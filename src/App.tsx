@@ -1,21 +1,28 @@
-import './App.css';
-import HeaderNavBar from './components/HeaderNavBar';
-import Footer from './components/Footer';
-import MainPage from './components/MainPage';
-import AboutMe from './components/AboutMe';
-import Experience from './components/Experience';
-import Contact from './components/Contact';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import "./App.css";
+import HeaderNavBar from "./components/HeaderNavBar";
+import Footer from "./components/Footer";
+import MainPage from "./components/MainPage";
+import AboutMe from "./components/AboutMe";
+import Experience from "./components/Experience";
+import Contact from "./components/Contact";
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  useLocation,
+} from "react-router-dom";
 
 function AppContent() {
   const location = useLocation();
-  const darkPaths = ['/AboutMe', '/Experience', '/Contact'];
-  const isDark = darkPaths.some(p => p === location.pathname || location.pathname.startsWith(p + '/'));
+  const darkPaths = ["/AboutMe", "/Experience", "/Contact"];
+  const isDark = darkPaths.some(
+    (p) => p === location.pathname || location.pathname.startsWith(p + "/"),
+  );
 
   return (
-    <div className={`App ${isDark ? 'dark-mode' : ''}`}>
+    <div className={`App ${isDark ? "dark-mode" : ""}`}>
       <header>
-        <HeaderNavBar/>
+        <HeaderNavBar />
       </header>
       <main>
         <Routes>

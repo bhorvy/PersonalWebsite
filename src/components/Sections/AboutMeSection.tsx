@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from "react";
 
 function AboutMe() {
   const [scrollY, setScrollY] = useState(0);
@@ -17,24 +17,29 @@ function AboutMe() {
     };
 
     handleScroll();
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const parallaxOffset = Math.max(0, (scrollY - sectionTop) * 0.3);
 
   return (
-    <div ref={sectionRef} className='section-div'>
+    <div ref={sectionRef} className="section-div">
       <img
         src="../../../PhotosNDocs/stadium.jpg"
-        alt='Colorado State Stadium'
-        className='section-image'
+        alt="Colorado State Stadium"
+        className="section-image"
         style={{ transform: `translateY(${parallaxOffset}px)` }}
       />
       <div className="container text-center section-text">
-        <div className="col-lg-5 d-flex flex-column align-items-center justify-content-center text-center div-style px-2" style={{ minHeight: '30vh', minWidth: '40vh' }}
-          onClick={() => window.location.href = "AboutMe"}>
-          <h2 data-usal="text-shimmer split-letter duration-2000 split-delay-100">About Me</h2>
+        <div
+          className="col-lg-5 d-flex flex-column align-items-center justify-content-center text-center div-style px-2"
+          style={{ minHeight: "30vh", minWidth: "40vh" }}
+          onClick={() => (window.location.href = "AboutMe")}
+        >
+          <h2 data-usal="text-shimmer split-letter duration-2000 split-delay-100">
+            About Me
+          </h2>
         </div>
       </div>
     </div>

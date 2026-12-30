@@ -1,7 +1,7 @@
 {
   "short_name": "Brennan Horvath",
   "name": "Brennan Horvath Website",
-  "icons": [  ],
+  "icons": [],
   "start_url": ".",
   "display": "standalone",
   "theme_color": "#000000",

@@ -4,7 +4,7 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-color: #F4F3F2;
+  background-color: #f4f3f2;
 }
 
 footer {
@@ -44,33 +44,33 @@ header {
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%)
+  transform: translate(-50%, -50%);
 }
 
 .section-div {
   position: relative;
   overflow: hidden;
-  height: 95vh
+  height: 95vh;
 }
 
 .section-image {
-   width: 100vw;
-   height: 92vh;
-   display: inline-flex;
-   transition: transform 0.1s ease-out;
-   object-fit: cover;
+  width: 100vw;
+  height: 92vh;
+  display: inline-flex;
+  transition: transform 0.1s ease-out;
+  object-fit: cover;
 }
 
 .section-text {
   height: 100%;
-  display: flex; 
-  align-items: center; 
+  display: flex;
+  align-items: center;
   justify-content: center;
   position: absolute;
   top: 0;
   left: 0;
   right: 0;
-  z-index: 1
+  z-index: 1;
 }
 
 .div-style {
@@ -89,7 +89,7 @@ header {
 }
 
 .div-style-3 {
-  background-color: #F4F3F2;
+  background-color: #f4f3f2;
   color: black;
   border-radius: 12px;
   z-index: 12;
@@ -98,7 +98,9 @@ header {
 .div-style:hover {
   background-color: lightskyblue;
   color: black;
-  transition: background-color 0.3s, color 0.3s;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
 }
 
 .icons {
@@ -117,8 +119,8 @@ header {
 .white-text .brand-large,
 .white-text .brand-med,
 .white-text .icons {
-  color: #F4F3F2 !important;
-  fill: #F4F3F2 !important;
+  color: #f4f3f2 !important;
+  fill: #f4f3f2 !important;
 }
 
 .white-text .icons:hover {
@@ -138,7 +140,7 @@ header {
 }
 
 ::-webkit-scrollbar-thumb {
-   background-color: darkslategray;
+  background-color: darkslategray;
   mix-blend-mode: difference;
   border-radius: 12px;
 }

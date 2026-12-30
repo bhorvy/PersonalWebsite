@@ -6,6 +6,7 @@ import AboutMe from "./components/AboutMe";
 import Experience from "./components/Experience";
 import Contact from "./components/Contact";
 import Blog from "./components/Blog";
+import BlogOne from "./components/BlogPosts/BlogOne";
 import {
   BrowserRouter as Router,
   Routes,
@@ -32,6 +33,7 @@ function AppContent() {
           <Route path="AboutMe" element={<AboutMe />} />
           <Route path="Contact" element={<Contact />} />
           <Route path="Blog" element={<Blog />} />
+          <Route path="Blog/1" element={<BlogOne />} />
         </Routes>
       </main>
       <footer className="App-footer">

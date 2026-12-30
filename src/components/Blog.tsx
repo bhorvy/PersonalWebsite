@@ -70,22 +70,17 @@ function Blog() {
             className="m-0"
             data-usal="text-fluid split-letter duration-1750 split-delay-75"
           >
-            Blog
+            Blogs
           </h2>
         </div>
         <div
           className="col-lg-2 d-flex flex-column justify-content-center div-style-3 my-2 text-center"
           style={{ minHeight: "20vh", minWidth: "70vh" }}
+          onClick={() => (window.location.href = "Blog/1")}
         >
           <h4 data-usal="text-fluid split-letter duration-1750 split-delay-75">
-            Currently:
+            Blog 1: First Post
           </h4>
-          <p className="px-2">
-            Adding onto this site. Using ThreeJS and Blender for ASCII art.{" "}
-            <br></br>
-            Building a Blackjack game with a Balatro Twist in C++, implementing
-            Lua asap.
-          </p>
         </div>
       </div>
     </div>

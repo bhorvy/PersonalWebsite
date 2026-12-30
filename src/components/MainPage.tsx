@@ -3,6 +3,7 @@ import HeroSection from "./Sections/HeroSection";
 import ExperienceSection from "./Sections/ExperienceSection";
 import ResumeSection from "./Sections/ResumeSection";
 import ContactSection from "./Sections/ContactSection";
+import BlogSection from "./Sections/BlogSection";
 
 export default function MainPage() {
   return (
@@ -19,6 +20,10 @@ export default function MainPage() {
       <div style={{ minHeight: "15vh" }}></div>
 
       <ExperienceSection />
+
+      <div style={{ minHeight: "15vh" }}></div>
+
+      <BlogSection />
 
       <div style={{ minHeight: "15vh" }}></div>
 

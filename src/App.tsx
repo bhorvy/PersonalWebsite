@@ -5,6 +5,7 @@ import MainPage from "./components/MainPage";
 import AboutMe from "./components/AboutMe";
 import Experience from "./components/Experience";
 import Contact from "./components/Contact";
+import Blog from "./components/Blog";
 import {
   BrowserRouter as Router,
   Routes,
@@ -14,7 +15,7 @@ import {
 
 function AppContent() {
   const location = useLocation();
-  const darkPaths = ["/AboutMe", "/Experience", "/Contact"];
+  const darkPaths = ["/AboutMe", "/Experience", "/Contact", "/Blog"];
   const isDark = darkPaths.some(
     (p) => p === location.pathname || location.pathname.startsWith(p + "/"),
   );
@@ -30,6 +31,7 @@ function AppContent() {
           <Route path="Experience" element={<Experience />} />
           <Route path="AboutMe" element={<AboutMe />} />
           <Route path="Contact" element={<Contact />} />
+          <Route path="Blog" element={<Blog />} />
         </Routes>
       </main>
       <footer className="App-footer">

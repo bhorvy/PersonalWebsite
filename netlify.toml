@@ -3,4 +3,5 @@
   to = "/index.html"
   status = 200
 [build]
-  SECRETS_SCAN_OMIT_KEYS = ["VITE_EMAIL_KEY", "VITE_EMAIL_SERVICE_ID", "VITE_EMAIL_TEMPLATE_ID"]
+  command = "npm run build"
+  publish = "dist"

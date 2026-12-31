@@ -64,20 +64,20 @@ function AboutMe() {
           About Me
         </h2>
         <p className="m-4">
-          My previous experience includes four months at SGI (Saskatchewan
-          Government Insurance), where I was a full stack developer in a C#,
-          React with TypeScipt environment. As well as, a work term with the
-          Government of Saskatchewan, doing configuration and help desk work for
-          12 months. I have a passion for building good software and leveraging
-          technology to solve problems. I enjoy building personal projects
-          alongside my coursework. Currently exploring ThreeJS, and developing a
-          blackjack game in C++/Lua.
+          My previous experience includes 8 months at SaskTel, where I worked as
+          a software developer, and managed the internal tooling systems and
+          infrastructure. Four months at SGI (Saskatchewan Government
+          Insurance), where I was a full stack developer in a C#, React with
+          TypeScipt environment. As well as, a work term with the Government of
+          Saskatchewan, doing configuration and help desk work for 12 months. I
+          have a passion for building good software and leveraging technology to
+          solve problems. I enjoy building personal projects. Currently
+          exploring self-hosting, homelabbing.
           <br></br>
           <br></br>
           Ex-university football player for the Regina Rams. In my spare time I
           help out coaching my old high school team. Enjoy playing games,
-          currently Deadlock. Love doing puzzles and watching sports and playing
-          recreationally.
+          currently Deadlock. Love watching sports and playing recreationally.
         </p>
       </div>
     </div>

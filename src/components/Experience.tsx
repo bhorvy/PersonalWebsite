@@ -80,11 +80,23 @@ function Experience() {
           <h4 data-usal="text-fluid split-letter duration-1750 split-delay-75">
             Currently:
           </h4>
-          <p className="px-2">
-            Adding onto this site. Using ThreeJS and Blender for ASCII art.{" "}
-            <br></br>
-            Building a Blackjack game with a Balatro Twist in C++, implementing
-            Lua asap.
+          <h5>
+            <b>Site Reliability Specialist @ The Co-operators</b>
+          </h5>
+        </div>
+        <div
+          className="col-lg-2 d-flex flex-column justify-content-center text-center div-style-3 my-2 px-2"
+          style={{ minHeight: "25vh", minWidth: "70vh" }}
+        >
+          <h4 data-usal="text-fluid split-letter duration-1750 split-delay-75">
+            May 2026 - December 2026
+          </h4>
+          <h5>
+            <b>Software Developer Intern @ SaskTel</b>
+          </h5>
+          <p>
+            Golang, TypeScript, Angular, Jest, Gitlab CI/CD, NetBox, Kubernetes,
+            Docker, Terraform, Linux, FluxCD
           </p>
         </div>
         <div

@@ -32,9 +32,9 @@ function HeroSection() {
             className="main-p mt-2"
             data-usal="fade-u split-word split-delay-33"
           >
-            Computer Science Student at the University of Regina
+            Computer Science Graduate at the University of Regina
             <br></br>
-            Currently: Waiting to start new job!
+            Currently: Waiting to start new job at The Co-operators!
           </p>
         </div>
       </div>

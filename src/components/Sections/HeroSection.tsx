@@ -34,7 +34,7 @@ function HeroSection() {
           >
             Computer Science Student at the University of Regina
             <br></br>
-            Currently: Back to School
+            Currently: Waiting to start new job!
           </p>
         </div>
       </div>
